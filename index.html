@@ -14,6 +14,12 @@
                 <img src="assets/icons/Logo.png" alt="Логотип мебельного бренда" width="150">
             </a>
             
+            <button class="burger-menu" id="burgerMenu">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </button>
+
             <nav class="nav">
                 <ul class="nav__list">
                     <li>
@@ -152,6 +158,43 @@
             </div>
         </section>
         
+        <section class="masonry-section">
+            <div class="container">
+                <h2 class="section-title">Дополнительные материалы</h2>
+                <div class="masonry-grid">
+                    <article class="masonry-item masonry-item--short">
+                        <h3>Краткий материал</h3>
+                        <p>Короткое описание новинки.</p>
+                    </article>
+                    
+                    <article class="masonry-item masonry-item--tall">
+                        <h3>Подробный материал</h3>
+                        <p>Развёрнутое описание с дополнительной информацией и деталями реализации. Инструкция по сборке и уходу за мебелью.</p>
+                    </article>
+                    
+                    <article class="masonry-item">
+                        <h3>Стандартный материал</h3>
+                        <p>Обычное описание материала средней длины. Особенности и преимущества дизайна.</p>
+                    </article>
+                    
+                    <article class="masonry-item masonry-item--very-tall">
+                        <h3>Обширный материал</h3>
+                        <p>Полное описание со всеми техническими характеристиками, особенностями применения и рекомендациями по использованию в различных условиях. Гарантийные обязательства и сервисное обслуживание.</p>
+                    </article>
+                    
+                    <article class="masonry-item masonry-item--short">
+                        <h3>Советы по уходу</h3>
+                        <p>Рекомендации по поддержанию внешнего вида мебели.</p>
+                    </article>
+                    
+                    <article class="masonry-item">
+                        <h3>Экологичность</h3>
+                        <p>Информация об используемых материалах и их экологической безопасности.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
         <section class="newsletter">
             <div class="container">
                 <h2 class="section-title">Join the club and get the benefits</h2>
@@ -229,5 +272,17 @@
             </div>
         </div>
     </footer>
+    
+    <script>
+        document.getElementById('burgerMenu').addEventListener('click', function() {
+            document.querySelector('.nav__list').classList.toggle('active');
+        });
+        
+        document.querySelectorAll('.nav__list a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.nav__list').classList.remove('active');
+            });
+        });
+    </script>
 </body>
 </html>

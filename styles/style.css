@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  background: #fff;
+}
+
+.header__icons a {
+  margin-left: 1rem;
+}
+
+/* NAV */
+.nav__list {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #2c5530;
+}
+
+/* HERO */
+.hero-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: #2c5530;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background: #1e3a22;
+}
+
+/* PRODUCTS */
+.product-card {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.product-card--large {
+  grid-column: span 2;
+}
+
+/* BUTTONS */
+.subscribe-button,
+.about-button {
+  padding: 0.75rem 1.5rem;
+  background: #2c5530;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.subscribe-button:hover,
+.about-button:hover {
+  background: #1e3a22;
+}
